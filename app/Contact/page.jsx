@@ -5,7 +5,7 @@ export default function ContactPage() {
         <div className="min-h-screen bg-blue-50  py-12 px-3 md:px-6  mt-2 rounded-xl border">
             <div className="max-w-4xl mx-auto text-center mb-12">
                 <h1 className="text-4xl mt-4 font-bold text-indigo-700 galada-regular">যোগাযোগ</h1>
-                <p className="mt-2 text-gray-700 lg:text-lg">মাদরাসার শিক্ষকবৃন্দের সাথে যোগাযোগের জন্য নিচের তথ্য ব্যবহার করুন।</p>
+                <p className="mt-2 text-gray-700 lg:text-lg">মাদরাসার অফিসে যোগাযোগের জন্য নিচের তথ্য ব্যবহার করুন।</p>
             </div>
 
             <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
@@ -17,7 +17,7 @@ export default function ContactPage() {
                     email="ksua1980@gmail.com"
                 />
                 <ContactCard
-                    title="Admin Officer"
+                    title="Chief Admin"
                     phone="01627-449269"
                     whatsapp="+8801627449269"
                     name="Khondoker Ibrahim Jasim"

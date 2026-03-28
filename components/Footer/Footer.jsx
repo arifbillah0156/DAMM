@@ -32,7 +32,7 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
-                <Link href="https://www.facebook.com/DarulAzharModelMadrasah/">
+                <Link href="https://www.facebook.com/DarulAzhar.bd/">
                   <i className="fa-brands fa-facebook mr-2"></i>
                   <span className="hover:text-gray-300 underline underline-offset-4">Facebook</span>
                 </Link>
@@ -65,7 +65,7 @@ const Footer = () => {
                   className="flex items-center space-x-2 hover:text-gray-300"
                 >
                   <i className="fas fa-phone-alt"></i>
-                  <span>+88 01627-449269 (Admin)</span>
+                  <span>+88 01627-449269 (Chief Admin)</span>
                 </a>
               </li>
               <li>

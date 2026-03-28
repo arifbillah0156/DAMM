@@ -29,6 +29,7 @@ export default function HomeSection4() {
       title: "Digital Campus",
       content: `House: 36, Road: 05, Sector: 13, Uttara, Dhaka.`,
       map: "https://www.google.com/maps/embed?pb=!4v1752896558925!6m8!1m7!1seJkH6TjGz1m3nhQYsrxLAg!2m2!1d23.86997763925196!2d90.38827204598951!3f7.132060077127238!4f3.448519017910698!5f0.4000000000000002"
+
     },
   ];
 
