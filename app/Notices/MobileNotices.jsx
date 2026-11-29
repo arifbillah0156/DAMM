@@ -363,8 +363,8 @@ const MobileNotices = ({ notices = [], isLoading = false }) => {
                     paginatedNotices.map((notice, index) => (
                         <motion.div
                             key={notice[0]}
-                            className="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100"
-                            onClick={() => setSelectedNotice(notice)}
+                            className="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100 focus:ring-2 ring-of ring-blue-600"
+                            // onClick={() => setSelectedNotice(notice)}
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.3, delay: 0.1 * index }}
@@ -410,14 +410,14 @@ const MobileNotices = ({ notices = [], isLoading = false }) => {
 
                                 <div className="mb-3">
                                     <button
-                                        onClick={() => setSelectedNotice(notice)}
+                                        // onClick={() => setSelectedNotice(notice)}
                                         className="text-left w-full"
                                     >
-                                        <a href={notice[1].link} target='__blank' className="text-lg font-medium text-gray-800 mb-1 hover:text-blue-600 transition-colors flex">
+                                        <a href={notice[1].link} target='__blank' className="text-lg font-medium  mb-1 text-blue-600 transition-colors flex">
                                             <span className="min-w-8 max-w-8 min-h-8 max-h-8 rounded-full bg-blue-100  mr-3 group-hover:bg-blue-200 transition-colors flex justify-center items-center">
                                                 <FiFileText className="text-blue-500" />
                                             </span>
-                                            <span className='hover:underline decoration-dotted underline-offset-4 mt-[3px]'>{notice[1].title}</span>
+                                            <span className='underline hover:decoration-dotted underline-offset-4 mt-[3px]'>{notice[1].title}</span>
                                         </a>
                                         {notice[1].description && (
                                             <p className="text-gray-600 text-sm line-clamp-2">
