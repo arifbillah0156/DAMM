@@ -8,8 +8,9 @@ export default function ContactPage() {
                 <p className="mt-2 text-gray-700 lg:text-lg">মাদরাসার অফিসে যোগাযোগের জন্য নিচের তথ্য ব্যবহার করুন।</p>
             </div>
 
-            <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
                 <ContactCard
+                    img="/Images/Contact_Image/Principal.jpg"
                     title="Principal"
                     phone="01919-916222"
                     whatsapp="+8801919916222"
@@ -17,27 +18,34 @@ export default function ContactPage() {
                     email="ksua1980@gmail.com"
                 />
                 <ContactCard
+                    img="/Images/Contact_Image/Admin.jpg"
                     title="Chief Admin"
                     phone="01627-449269"
                     whatsapp="+8801627449269"
                     name="Khondoker Ibrahim Jasim"
                     email="azharmedia14@gmail.com"
                 />
+
                 <ContactCard
+                    img="/Images/Contact_Image/MahmudulHassan.jpg"
+                    title="Alim Co-ord"
+                    phone="01736-716935"
+                    whatsapp="+8801736716935"
+                    name="Dr. Mahmudul Hassan Faruky"
+                    email="hassanfaruky@gmail.com"
+                />
+
+                <ContactCard
+                    img="/Images/Contact_Image/AbuSaleh.jpg"
                     title="Sr. Teacher & Co-ord"
                     phone="01997-049300"
                     whatsapp="+8801997049300"
                     name="Mohammad Abu Saleh"
                     email="mdabusaleh9996@gmail.com"
                 />
+
                 <ContactCard
-                    title="Sci. Teacher & Asst. Co-ord"
-                    phone="01770-823945"
-                    whatsapp="+8801770823945"
-                    name="Md. Tanzil Alam"
-                    email="tanzilalom02@gmail.com"
-                />
-                <ContactCard
+                    img="/Images/Contact_Image/ArifBillah.jpg" 
                     title="IT Officer"
                     phone="01844-838723"
                     whatsapp="+8801844838723"
