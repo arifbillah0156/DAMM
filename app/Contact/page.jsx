@@ -45,6 +45,15 @@ export default function ContactPage() {
                 />
 
                 <ContactCard
+                    img="/Images/Contact_Image/Ferdaus.jpg"
+                    title="Librarian & Office Assistant"
+                    phone="01718-442421"
+                    whatsapp="+8801718442421"
+                    name="Md. Ferdaus Hossain"
+                    email="ferdaus442421@gmail.com"
+                />
+
+                <ContactCard
                     img="/Images/Contact_Image/ArifBillah.jpg" 
                     title="IT Officer"
                     phone="01844-838723"
